@@ -4,7 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Saeed+Al-Shahrani+%F0%9F%91%8B;Computer+Science+Graduate+(AI+Track);Machine+Learning+%26+Data+Analysis;Building+Intelligent+%26+Secure+Systems" alt="Typing SVG" />
 
 <p>
-  <b>B.Sc. in Computer Science (AI Track)</b> &nbsp;•&nbsp; <b>King Khalid University </b> &nbsp;•&nbsp; 📍 <b>Abha, Saudi Arabia</b>
+  <b>B.Sc. in Computer Science (AI Track)</b> &nbsp;•&nbsp; <b>King Khalid University </b> &nbsp;•&nbsp; 📍 <b>Saudi Arabia</b>
 </p>
 
 <!-- Social & Contact Badges -->
@@ -92,7 +92,15 @@ Computer Science graduate from **King Khalid University** (**AI Track**, GPA **4
 
 ### 📊 GitHub Analytics
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=saeod&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saeod&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<a href="https://github.com/saeod">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=saeod&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/saeod">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saeod&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</a>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=saeod&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
