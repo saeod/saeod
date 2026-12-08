@@ -93,14 +93,7 @@ Computer Science graduate from **King Khalid University** (**AI Track**, GPA **4
 ### 📊 GitHub Analytics
 
 <a href="https://github.com/saeod">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=saeod&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=saeod&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </a>
-<a href="https://github.com/saeod">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saeod&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=saeod&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
